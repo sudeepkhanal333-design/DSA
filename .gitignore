@@ -1,0 +1,13 @@
+﻿# Compiled binaries
+*.exe
+*.obj
+*.o
+*.out
+
+# IDE/editor
+.vscode/
+.vs/
+
+# OS
+Thumbs.db
+.DS_Store
